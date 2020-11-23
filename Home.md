@@ -8,14 +8,14 @@ This project aims to list somes.
 
 
 
-## **Hadoop **
+## Hadoop 
    when talking about hadoop there is often a misconception about what it's.
    Early in his creation hadoop includes both enginer processing calls hadoop mapreduce and hdfs  for hadoop  distributed filed system
    
 
   with the recent evolution Apache spark has grown as a more suitable solution for all batch job.
 
-## HIVE 
+## Hive 
 
 
 ## Spark   
