@@ -24,7 +24,23 @@ This project aims to list somes.
       Repartition   df.repartition(Nb_partitions,column_partition) # if there is no specific Nb_partition by default it's will be 200.
 
  
-     To connect spark to Hive we need to use HIVE DATAWAREHOUSE CONNECTOR (HWC)
+     To connect spark to Hive we need to use HIVE DATAWAREHOUSE CONNECTOR (HWC), for this purpose , you should send precise some options weither in the spark-submit or spark-shell(pyspark) console 
+
+if you're using HortonWorks DISTRIBUTION you should have something like this 
+
+   spark-submit or  spark-shell or pyspark follows by this options  --jars /usr/hdp/current/hive_warehouse_connector/hive-warehouse-connector-assembly-1.0.0.3.1.5.0-152.jar \
+
+
+   Then in your programm you should  have
+
+          from pyspark_llap import HiveWarehouseSession
+
+           hive = HiveWarehouseSession.session(self.spark_session).build()
+
+           data_frame =  hive.execute("your query")
+  
+
+
 
      xml-file to process xml files with spark, you can use spark-xml.
 
