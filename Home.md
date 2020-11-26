@@ -34,11 +34,11 @@ if you're using HortonWorks DISTRIBUTION you should have something like this
  --py-files  /usr/hdp/current/hive_warehouse_connector/pyspark_hwc-1.0.0.3.1.5.0-152.zip
 
 
-   Then in your programm you should  have
+Then in your programm you should  have
 
-          from pyspark_llap import HiveWarehouseSession
+ from pyspark_llap import HiveWarehouseSession
 
-           hive = HiveWarehouseSession.session(self.spark_session).build()
+ hive = HiveWarehouseSession.session(self.spark_session).build()
 
            data_frame =  hive.execute("your query")
   
