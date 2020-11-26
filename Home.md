@@ -28,7 +28,10 @@ This project aims to list somes.
 
 if you're using HortonWorks DISTRIBUTION you should have something like this 
 
-   spark-submit or  spark-shell or pyspark follows by this options  --jars /usr/hdp/current/hive_warehouse_connector/hive-warehouse-connector-assembly-1.0.0.3.1.5.0-152.jar \
+   spark-submit or  spark-shell or 
+   
+  pyspark  --master yarn  --jars /usr/hdp/current/hive_warehouse_connector/hive-warehouse-connector-assembly-1.0.0.3.1.5.0-152.jar \
+ --py-files  /usr/hdp/current/hive_warehouse_connector/pyspark_hwc-1.0.0.3.1.5.0-152.zip
 
 
    Then in your programm you should  have
